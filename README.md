@@ -21,3 +21,12 @@ The following video shows a full cardiac cycle of left ventricle myocardium wall
 <div align=center><img width="132.4" height="165.35" src="https://github.com/DeepTag/NeuralDeformableModels/blob/main/tagging_masks/NHC023_LAX_1.gif"/><img width="132.4" height="165.35" src="https://github.com/DeepTag/NeuralDeformableModels/blob/main/tagging_masks/NHC023_LAX_5.gif"/><img width="132.4" height="165.35" src="https://github.com/DeepTag/NeuralDeformableModels/blob/main/tagging_masks/NHC023_LAX_3.gif"/><img width="132.4" height="165.35" src="https://github.com/DeepTag/NeuralDeformableModels/blob/main/tagging_masks/NHC023_SAX_3.gif"/><img width="132.4" height="165.35" src="https://github.com/DeepTag/NeuralDeformableModels/blob/main/tagging_masks/NHC023_SAX_6.gif"/><img width="132.4" height="165.35" src="https://github.com/DeepTag/NeuralDeformableModels/blob/main/tagging_masks/NHC023_SAX_9.gif"/></div>
 <div align=center><img width="300" height="300" src="https://github.com/DeepTag/NeuralDeformableModels/blob/main/LV_wall_dynamics_0.12.gif"/></div>
 <div align=center><img width="820" height="178.3" src="https://github.com/DeepTag/NeuralDeformableModels/blob/main/NHC005_cycle.png"/></div>
+
+## Demo 4
+The following video shows a 4D cine of a ToF patient.  
+<div align=center><img width="300" height="300" src="https://github.com/DeepTag/NeuralDeformableModels/blob/main/a453317b_cine.gif"/></div>
+
+## Demo 5
+The following video shows a 4D cine of a ToF patient.  
+<div align=center><img width="300" height="300" src="https://github.com/DeepTag/NeuralDeformableModels/blob/main/181c3e5f_cine.gif"/></div>
+
