@@ -24,9 +24,9 @@ The following video shows a full cardiac cycle of left ventricle myocardium wall
 
 ## Demo 4
 The following video shows a 4D cine of a ToF patient.  
-<div align=center><img width="300" height="300" src="https://github.com/DeepTag/NeuralDeformableModels/blob/main/a453317b_cine.gif"/></div>
+<div align=center><img width="900" height="900" src="https://github.com/DeepTag/NeuralDeformableModels/blob/main/a453317b_cine.gif"/></div>
 
 ## Demo 5
 The following video shows a 4D cine of a ToF patient.  
-<div align=center><img width="300" height="300" src="https://github.com/DeepTag/NeuralDeformableModels/blob/main/181c3e5f_cine.gif"/></div>
+<div align=center><img width="900" height="900" src="https://github.com/DeepTag/NeuralDeformableModels/blob/main/181c3e5f_cine.gif"/></div>
 
